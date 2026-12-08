@@ -98,33 +98,35 @@
             </td>
             <td valign="top" width="32%">
 		    <pre><code>// <a href="https://prettier.io/docs/en/configuration.html">.prettierrc</a>
-<sup>
-{
- "printWidth": 80,
- "tabWidth": 2,
- "useTabs": true,
- "semi": true,
- "singleQuote": true,
- "trailingComma": "none",
- "bracketSpacing": true,
- "arrowParens": "avoid",
- "proseWrap": "preserve",
- "doctypeHtml": false,
- "htmlWhitespaceSensitivity": "css",
- "overrides": [
+<sup>{
+  "printWidth": 120,
+  "tabWidth": 2,
+  "useTabs": true,
+  "semi": true,
+  "singleQuote": true,
+  "trailingComma": "none",
+  "bracketSpacing": true,
+  "arrowParens": "avoid",
+  "proseWrap": "preserve",
+  "plugins": [
+    "./prettier-plugin-keep-doctype.mjs",
+    "./prettier-plugin-html-attrs.mjs"
+  ],
+  "overrides": [
   {
-   "files": "*.css",
-   "options": {
-    "singleQuote": false,
-    "useTabs": true,
-    "tabWidth": 4
-   }
+    "files": "*.css",
+    "options": {
+      "singleQuote": false,
+      "useTabs": true,
+      "tabWidth": 4
+    }
   },
   {
-   "files": "*.svg",
-   "options": {
-    "parser": "html"
-   }
+    "files": "*.htm",
+    "options": {
+      "singleAttributePerLine": true,
+      "printWidth": 180
+    }
   }
  ]
 }</sup></code></pre>
