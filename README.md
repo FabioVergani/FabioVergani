@@ -111,27 +111,23 @@
   "bracketSpacing": true,
   "arrowParens": "avoid",
   "proseWrap": "preserve",
-  "<a href="https://github.com/FabioVergani/Prettier-plugins">plugins</a>": [
-    "./prettier-plugin-keep-doctype.mjs",
-    "./prettier-plugin-html-attrs.mjs"
-  ],
-  "overrides": [
-  {
-    "files": "*.css",
-    "options": {
-      "singleQuote": false,
-      "useTabs": true,
-      "tabWidth": 4
-    }
-  },
-  {
+  "<a href="https://github.com/FabioVergani/Prettier-plugins">plugins</a>": [<!-- "./prettier-plugin-keep-doctype.mjs", "./prettier-plugin-html-attrs.mjs"-->],
+  "overrides": [<!--
+   {
+     "files": "*.css",
+     "options": {
+       "singleQuote": false,
+       "useTabs": true,
+       "tabWidth": 4
+     }
+   },
+   {
     "files": "*.htm",
     "options": {
       "singleAttributePerLine": true,
       "printWidth": 180
     }
-  }
- ]
+ }-->]
 }</sup></code></pre>
 <pre>
 // <a href="https://prettier.io/playground">prettier</a>-ignore
@@ -139,8 +135,7 @@
             </td>
             <td valign="top" width="34%">
 			<h4><a href="https://try.terser.org">Terser</a></h4>
-<pre><code>// <a href="https://terser.org/docs/api-reference#minify-options-structure">options</a>
-<sup>
+<pre>// <a href="https://terser.org/docs/api-reference#minify-options-structure">options</a><code><sup>
 {
     compress: {
       booleans: false,
@@ -158,9 +153,9 @@
     keep_classnames: true,
     keep_fnames: true
 }</sup></code></pre>
-<pre>
-<code><sub>terser input.js -o output.js --config-file <a href="https://terser.org/docs/api-reference/#minify-options-structure">tc.json</a></sub></code>
-</pre>
+<!--
+terser input.js -o output.js --config-file tc.json
+-->
             </td>
         </tr>
 		<tr>
